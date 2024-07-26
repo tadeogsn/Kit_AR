@@ -23,7 +23,7 @@ MonoBehaviour:
     useDelayedLoadingObjectTargets: 0
     modelTargetRecoWhileExtendedTracked: 1
     version: 9.6.4
-    eulaAcceptedVersions: '{"Values":["7.1","7.2","7.5","8.0","0.0","8.1","8.3","8.5","8.6","9.2","9.6","9.8","10.0","10.1","10.2","10.3","10.4","10.8","10.9","10.10","10.11","10.12","10.13","10.14","9.0","9.1","9.4","9.3","9.5","10.15","10.16"]}'
+    eulaAcceptedVersions: '{"Values":["7.1","7.2","7.5","8.0","0.0","8.1","8.3","8.5","8.6","9.2","9.6","9.8","10.0","10.1","10.2","10.3","10.4","10.8","10.9","10.10","10.11","10.12","10.13","10.14","9.0","9.1","9.4","9.3","9.5","10.15","10.16","10.18","10.19","10.20","10.21"]}'
   database:
     disableModelExtraction: 1
   videoBackground:
@@ -38,7 +38,7 @@ MonoBehaviour:
     autoImportArcore: 1
   playmode:
     mSequencePath: 
-    playModeType: 0
+    playModeType: 1
   webcam:
     renderTextureLayer: 30
   packageInformation:
