@@ -405,7 +405,7 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 14574}
     - Class: 114
-      Script: {instanceID: 119346}
+      Script: {instanceID: 90880}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -2641,4 +2641,4 @@ ScriptsOnlyBuild:
   - Assets/Scenes/LoginInput.unity
   - Assets/Scenes/MultitargetGSN.unity
   - Assets/Scenes/IOT_TARGET.unity
-  playerPath: C:/Users/tadeo/Desktop/ESCRITORIO/Macbook/compilacionesIOS/KIT_AR
+  playerPath: C:/Users/USER/Downloads/KIT GSN 2024 julio
