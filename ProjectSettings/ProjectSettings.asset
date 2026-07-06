@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: IOT
+  productName: Kit AR GSN
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -124,7 +124,7 @@ PlayerSettings:
     16:10: 1
     16:9: 1
     Others: 1
-  bundleVersion: 0.1
+  bundleVersion: 0.2
   preloadedAssets: []
   metroInputSource: 0
   wsaTransparentSwapchain: 0
@@ -267,7 +267,7 @@ PlayerSettings:
   - m_BuildTarget: 
     m_Icons:
     - serializedVersion: 2
-      m_Icon: {fileID: 2800000, guid: 301959ad766f45648ad2efca589d984c, type: 3}
+      m_Icon: {fileID: 2800000, guid: 6f2300c91b2f62f4f8375feb526e4fed, type: 3}
       m_Width: 128
       m_Height: 128
       m_Kind: 0
@@ -447,7 +447,12 @@ PlayerSettings:
   enableInternalProfiler: 0
   logObjCUncaughtExceptions: 1
   enableCrashReportAPI: 0
-  cameraUsageDescription: "requires access to your phone\u2019s camera."
+  cameraUsageDescription: "Esta aplicaci\xF3n utiliza la c\xE1mara para reconocer
+    marcadores en el entorno y proporcionar experiencias de realidad aumentada. La
+    c\xE1mara captura im\xE1genes en tiempo real para identificar los marcadores
+    y superponer informaci\xF3n virtual sobre ellos. Las im\xE1genes capturadas no
+    se almacenan ni se comparten con terceros. La informaci\xF3n se usa \xFAnicamente
+    para mejorar tu experiencia dentro de la aplicaci\xF3n."
   locationUsageDescription: 
   microphoneUsageDescription: 
   switchNetLibKey: 

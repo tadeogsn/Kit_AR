@@ -62,6 +62,7 @@
      <Compile Include="Assets\GSN\Modelo\LvadoraGSN_showroom\Scripts\Prueba_borrar.cs" />
      <Compile Include="Assets\GSN\Modelo\Transmision\Scripts\PositionHandler.cs" />
      <Compile Include="Assets\GSN\Scripts\Camara\rotation_panel.cs" />
+     <Compile Include="Assets\GSN\Scripts\CambiarScena.cs" />
      <Compile Include="Assets\GSN\Scripts\EventosIOT\IOTevents.cs" />
      <Compile Include="Assets\GSN\Scripts\EventosIOT\prueba.cs" />
      <Compile Include="Assets\GSN\Scripts\EventosIOT\transform.cs" />
@@ -72,6 +73,7 @@
      <Compile Include="Assets\GSN\Scripts\InputLogin\InputConexion.cs" />
      <Compile Include="Assets\GSN\Scripts\InputLogin\RamdomNumeber.cs" />
      <Compile Include="Assets\GSN\Scripts\Menu\menu.cs" />
+     <Compile Include="Assets\GSN\Scripts\OpenUrl.cs" />
      <Compile Include="Assets\GSN\Scripts\Raycast\ClickButton.cs" />
      <Compile Include="Assets\GSN\Scripts\Raycast\ExampleClass.cs" />
      <Compile Include="Assets\GSN\Scripts\Raycast\GsnRaycastObject.cs" />

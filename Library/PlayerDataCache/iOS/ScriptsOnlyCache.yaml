@@ -3,6 +3,7 @@ ScriptsOnlyBuild:
     Assembly-CSharp.dll:
     - AmbientLightManager
     - BORRAR
+    - CambiarScena
     - CameraFocus
     - ClickButton
     - ExampleClass
@@ -10,6 +11,7 @@ ScriptsOnlyBuild:
     - GsnRaycastObject
     - IOTevents
     - LoadingCircle
+    - OpenUrl
     - RamdomNumeber
     - RaycastColor
     - RotateCanvas
@@ -31,6 +33,8 @@ ScriptsOnlyBuild:
     - TMPro.TMP_StyleSheet
     Unity.VectorGraphics.dll:
     - Unity.VectorGraphics.SVGImage
+    Unity.XR.ARCore.Editor.dll:
+    - UnityEditor.XR.ARCore.ARCoreSettings
     Unity.XR.Management.Editor.dll:
     - UnityEditor.XR.Management.XRGeneralSettingsPerBuildTarget
     Unity.XR.Management.dll:
@@ -47,7 +51,6 @@ ScriptsOnlyBuild:
     - UnityEngine.UI.CanvasScaler
     - UnityEngine.UI.GraphicRaycaster
     - UnityEngine.UI.Image
-    - UnityEngine.UI.Slider
     - UnityEngine.UI.Text
     Vuforia.UnityExtensions.dll:
     - Vuforia.ImageTargetBehaviour
@@ -96,8 +99,6 @@ ScriptsOnlyBuild:
     - Class: 108
       Script: {instanceID: 0}
     - Class: 114
-      Script: {instanceID: 11368}
-    - Class: 114
       Script: {instanceID: 11372}
     - Class: 114
       Script: {instanceID: 11376}
@@ -122,35 +123,37 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 12252}
     - Class: 114
-      Script: {instanceID: 12360}
+      Script: {instanceID: 12362}
     - Class: 114
-      Script: {instanceID: 12568}
+      Script: {instanceID: 12570}
     - Class: 114
-      Script: {instanceID: 13160}
+      Script: {instanceID: 12782}
     - Class: 114
-      Script: {instanceID: 13172}
+      Script: {instanceID: 13164}
     - Class: 114
-      Script: {instanceID: 13464}
+      Script: {instanceID: 13176}
     - Class: 114
-      Script: {instanceID: 13500}
+      Script: {instanceID: 13468}
     - Class: 114
-      Script: {instanceID: 13926}
+      Script: {instanceID: 13504}
     - Class: 114
-      Script: {instanceID: 14056}
+      Script: {instanceID: 13930}
     - Class: 114
-      Script: {instanceID: 14258}
+      Script: {instanceID: 14060}
     - Class: 114
-      Script: {instanceID: 14520}
+      Script: {instanceID: 14262}
     - Class: 114
-      Script: {instanceID: 14536}
+      Script: {instanceID: 14524}
     - Class: 114
-      Script: {instanceID: 14548}
+      Script: {instanceID: 14540}
     - Class: 114
-      Script: {instanceID: 14550}
+      Script: {instanceID: 14552}
     - Class: 114
-      Script: {instanceID: 14558}
+      Script: {instanceID: 14554}
     - Class: 114
-      Script: {instanceID: 14574}
+      Script: {instanceID: 14562}
+    - Class: 114
+      Script: {instanceID: 14578}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -209,19 +212,21 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 12252}
     - Class: 114
-      Script: {instanceID: 12360}
+      Script: {instanceID: 12286}
     - Class: 114
-      Script: {instanceID: 12906}
+      Script: {instanceID: 12362}
     - Class: 114
-      Script: {instanceID: 13308}
+      Script: {instanceID: 12910}
     - Class: 114
-      Script: {instanceID: 13374}
+      Script: {instanceID: 13312}
     - Class: 114
-      Script: {instanceID: 13926}
+      Script: {instanceID: 13378}
     - Class: 114
-      Script: {instanceID: 14548}
+      Script: {instanceID: 13930}
     - Class: 114
-      Script: {instanceID: 14574}
+      Script: {instanceID: 14552}
+    - Class: 114
+      Script: {instanceID: 14578}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -251,8 +256,6 @@ ScriptsOnlyBuild:
       Script: {instanceID: 0}
     - Class: 48
       Script: {instanceID: 0}
-    - Class: 49
-      Script: {instanceID: 0}
     - Class: 74
       Script: {instanceID: 0}
     - Class: 81
@@ -278,25 +281,15 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 12252}
     - Class: 114
-      Script: {instanceID: 12360}
+      Script: {instanceID: 12362}
     - Class: 114
-      Script: {instanceID: 12404}
+      Script: {instanceID: 13378}
     - Class: 114
-      Script: {instanceID: 12570}
+      Script: {instanceID: 13930}
     - Class: 114
-      Script: {instanceID: 13374}
+      Script: {instanceID: 14552}
     - Class: 114
-      Script: {instanceID: 13550}
-    - Class: 114
-      Script: {instanceID: 13568}
-    - Class: 114
-      Script: {instanceID: 13926}
-    - Class: 114
-      Script: {instanceID: 14158}
-    - Class: 114
-      Script: {instanceID: 14548}
-    - Class: 114
-      Script: {instanceID: 14574}
+      Script: {instanceID: 14578}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -379,33 +372,35 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 12252}
     - Class: 114
-      Script: {instanceID: 12330}
+      Script: {instanceID: 12332}
     - Class: 114
-      Script: {instanceID: 12360}
+      Script: {instanceID: 12362}
     - Class: 114
-      Script: {instanceID: 12568}
+      Script: {instanceID: 12570}
     - Class: 114
-      Script: {instanceID: 13146}
+      Script: {instanceID: 12782}
     - Class: 114
-      Script: {instanceID: 13464}
+      Script: {instanceID: 13150}
     - Class: 114
-      Script: {instanceID: 13500}
+      Script: {instanceID: 13468}
     - Class: 114
-      Script: {instanceID: 13926}
+      Script: {instanceID: 13504}
     - Class: 114
-      Script: {instanceID: 14056}
+      Script: {instanceID: 13930}
     - Class: 114
-      Script: {instanceID: 14258}
+      Script: {instanceID: 14060}
     - Class: 114
-      Script: {instanceID: 14520}
+      Script: {instanceID: 14262}
     - Class: 114
-      Script: {instanceID: 14536}
+      Script: {instanceID: 14524}
     - Class: 114
-      Script: {instanceID: 14548}
+      Script: {instanceID: 14540}
     - Class: 114
-      Script: {instanceID: 14574}
+      Script: {instanceID: 14552}
     - Class: 114
-      Script: {instanceID: 90880}
+      Script: {instanceID: 14578}
+    - Class: 114
+      Script: {instanceID: 93478}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -431,6 +426,69 @@ ScriptsOnlyBuild:
     - Class: 328
       Script: {instanceID: 0}
     - Class: 329
+      Script: {instanceID: 0}
+    Assets/Scenes/Presentacion.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 49
+      Script: {instanceID: 0}
+    - Class: 81
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 108
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 11372}
+    - Class: 114
+      Script: {instanceID: 11376}
+    - Class: 114
+      Script: {instanceID: 11652}
+    - Class: 114
+      Script: {instanceID: 11700}
+    - Class: 114
+      Script: {instanceID: 12286}
+    - Class: 114
+      Script: {instanceID: 12362}
+    - Class: 114
+      Script: {instanceID: 12406}
+    - Class: 114
+      Script: {instanceID: 12572}
+    - Class: 114
+      Script: {instanceID: 13554}
+    - Class: 114
+      Script: {instanceID: 13572}
+    - Class: 114
+      Script: {instanceID: 13930}
+    - Class: 114
+      Script: {instanceID: 14162}
+    - Class: 114
+      Script: {instanceID: 14552}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 128
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+    - Class: 213
+      Script: {instanceID: 0}
+    - Class: 222
+      Script: {instanceID: 0}
+    - Class: 223
+      Script: {instanceID: 0}
+    - Class: 224
       Script: {instanceID: 0}
   scriptHashData:
   - hash:
@@ -1017,6 +1075,12 @@ ScriptsOnlyBuild:
     className: ResolutionSet
   - hash:
       serializedVersion: 2
+      Hash: 71bb6a6b6c8f052f948db64c7dd3ca4f
+    assemblyName: Assembly-CSharp.dll
+    namespaceName: 
+    className: CambiarScena
+  - hash:
+      serializedVersion: 2
       Hash: e8733e39efa851172df1c9eaef062265
     assemblyName: Unity.XR.ARFoundation.dll
     namespaceName: UnityEngine.XR.ARFoundation
@@ -1591,6 +1655,12 @@ ScriptsOnlyBuild:
     assemblyName: Assembly-CSharp.dll
     namespaceName: 
     className: InabilitarGamObejts
+  - hash:
+      serializedVersion: 2
+      Hash: ee20d80db0e71b45fa52fb7b04c4606c
+    assemblyName: Assembly-CSharp.dll
+    namespaceName: 
+    className: OpenUrl
   - hash:
       serializedVersion: 2
       Hash: 71bb6a6b6c8f052f948db64c7dd3ca4f
@@ -2637,6 +2707,7 @@ ScriptsOnlyBuild:
     className: Prueba_borrar
   platform: 9
   scenePathNames:
+  - Assets/Scenes/Presentacion.unity
   - Assets/Scenes/MENU.unity
   - Assets/Scenes/LoginInput.unity
   - Assets/Scenes/MultitargetGSN.unity

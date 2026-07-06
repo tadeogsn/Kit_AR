@@ -1,0 +1,39 @@
+fileFormatVersion: 2
+guid: ed06c7e36a4524c4190b1f9c2741e5fd
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Raleway
+  fontNames:
+  - Raleway
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 10c93e8321fb593489df8be525170b23, type: 3}
+  - {fileID: 12800000, guid: db42e693362c9a94d957aec43018200a, type: 3}
+  - {fileID: 12800000, guid: 195f7ec404fc21b49bf1ffcb5aa51c89, type: 3}
+  - {fileID: 12800000, guid: 26b74c76086a0f342bd83db83a006b82, type: 3}
+  - {fileID: 12800000, guid: 58c38e8837a7f834d96b8a911d985d3d, type: 3}
+  - {fileID: 12800000, guid: 234a0ba845e19ee40815a8edb357442d, type: 3}
+  - {fileID: 12800000, guid: 44864879668ad91418f03b55658e3fe9, type: 3}
+  - {fileID: 12800000, guid: 27f86bf9b4380174195459affb60f1fa, type: 3}
+  - {fileID: 12800000, guid: 734d543abbdc0bd429fed9aaacd62132, type: 3}
+  - {fileID: 12800000, guid: a5d35fda7a1242e41a4459485cd82a2f, type: 3}
+  - {fileID: 12800000, guid: 766ae05b986f3ac4c8854c78e65a67b6, type: 3}
+  - {fileID: 12800000, guid: b703bc8b1ab24ed4bae2653b19e5476a, type: 3}
+  - {fileID: 12800000, guid: 344202db2d458e7409c928542abe7154, type: 3}
+  - {fileID: 12800000, guid: 59c6577d47d6d8d448b97f378ddeb327, type: 3}
+  - {fileID: 12800000, guid: 9814168d359c5fe4ba0085a3487ea61f, type: 3}
+  - {fileID: 12800000, guid: a6e57e8e0249de74e84051510a6428e6, type: 3}
+  - {fileID: 12800000, guid: 52fc807ff1d3d9746b60323e9021adee, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
